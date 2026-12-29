@@ -2,14 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1"
-        name="viewport">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
   <title>Donut.js</title>
-  <link href="css/main.css"
-        rel="stylesheet">
-  <link href="favicon.png"
-        rel="shortcut icon"
-        type="image/png">
+  <link href="css/main.css" rel="stylesheet">
+  <link href="favicon.png" rel="shortcut icon" type="image/png">
   <style>
   .navigation-link {
     font-size: 22px;
@@ -19,10 +15,11 @@
     .navigation-link {
       font-size: 22px;
       flex: 1;
+    }
   }
 
   .farewell {
-    max-width: 600px;
+    max-width: 650px;
     margin-left: auto;
     margin-right: auto;
   }
@@ -33,6 +30,26 @@
     margin-left: auto;
     margin-right: auto;
     padding: 0;
+  }
+
+  hr {
+    background-color: transparent;
+    border: 0;
+    border-top: 6px dotted rgb(28, 64, 108);
+    box-shadow: none;
+    color: transparent;
+    margin: 3rem auto;
+    padding: 0;
+  }
+
+  h2 {
+    margin-top: 1rem;
+    text-wrap: balance;
+  }
+
+  .donny-hello {
+    display: block;
+    margin: 2rem auto;
   }
   </style>
 </head>
@@ -51,9 +68,14 @@
         <a class="navigation-link navigation-link-light-blue" href="/past-speakers/">Past Speakers</a>
       </nav>
       <div class="panel farewell">
-        <p>Donut.js was a monthly meet-up in Portland, OR with a handful of wonderful talks on tech, creativity, community, and the places they come together.</p>
-        <p>Donut.js ran from April 2016 to February 2020, with a total of 38 events and <a href="./past-speakers">125 talks</a>. We also <a href="https://github.com/donutjs/donutjs.club/blob/production/Donation%20Beneficiaries.md">donated upwards of $15K to local organizations</a> doing social good.</p>
-        <img alt="an illustration of an anthropomorphized donut waving at you" class="donny-hello" src="./img/wave.svg">
+        <p>Donut.js was a monthly meet-up in Portland, OR with a handful of
+        wonderful talks on tech, creativity, community, and the places they come
+        together.</p>
+        <p>Donut.js ran from April 2016 to February 2020, with a total of 38
+        events and <a href="./past-speakers">125 talks</a>. We also
+        <a href="https://github.com/donutjs/donutjs.club/blob/production/Donation%20Beneficiaries.md">donated upwards of $15K to local organizations</a> doing social good.</p>
+        <hr>
+        <h2>Farewell Announcement (April 2022)</h2>
         <p>Hello friends,</p>
         <p>We are sad to announce that Donut.js is officially winding down. The
         pandemic has taken its toll on everyone, and after two years of hiatus
@@ -64,28 +86,26 @@
         and ate our donuts and drank our LaCroix over the years.</p>
         <p>Special thanks also to our organizer team over the years, to our Code
         of Conduct Responders, to our live
-        captioner <a href="https://twitter.com/stenoknight">@StenoKnight</a>, to
-        <a href="https://twitter.com/aaronpk">Aaron Parecki</a> for expertly
-        recording our talks, and to <a
-        href="https://www.alchemycodelab.com/">Alchemy Code Lab</a> for hosting
-        us so graciously.</p>
+        captioner <a href="https://stenoknight.com">StenoKnight</a>, to
+        <a href="https://aaronparecki.com/">Aaron Parecki</a> for expertly
+        recording our talks, and to Alchemy Code Lab for hosting us so
+        graciously.</p>
         <p>We hope to see you all again someday, in some new expression of
         creativity and inclusivity in our tech community.</p>
-        <p>This website and the <a href="https://twitter.com/donutjs">@donutjs
-        Twitter account</a> will stay up, and past talks will remain available
+        <p>This website will stay up, and past talks will remain available
         on our <a href="/past-speakers">Past Speakers page</a> and on the <a
         href="https://www.youtube.com/c/DonutJS">Donut.js YouTube
         channel</a>.</p>
         <p>So long, and thanks for all the sprinkles!</p>
         <p>&mdash;The Donut.js Organizers, April 2022</p>
-        <p style="font-size: 96px; text-align: center; line-height: 0;">🍩‿🍩</p>
+        <!-- <p style="font-size: 96px; text-align: center; line-height: 0;">🍩‿🍩</p> -->
+        <img alt="an illustration of an anthropomorphized donut waving at you" class="donny-hello" src="./img/wave.svg">
       </div>
     </div>
   </div>
 
   <!-- generated sprinkles! -->
-  <canvas class="sprinkles"
-          id="sprinkles"></canvas>
+  <canvas class="sprinkles" id="sprinkles"></canvas>
   <script src="./js/sprinkles.js"></script>
 
 </body>
